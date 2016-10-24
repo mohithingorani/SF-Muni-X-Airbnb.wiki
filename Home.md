@@ -9,8 +9,10 @@ Work:
 * The routes & stops are mapped out based on the data and official color of the route.
 * The Airbnb locations are represented as orange points. In future work the colors can represent price, distance from muni stop, convenience etc.
 * Neighbor and street details are revealed on mouseover.
+
 ![1](SF-Muni-X-Airbnb/images/Screen Shot 2016-10-24 at 1.49.52 AM.png)
 ![2](SF-Muni-X-Airbnb/images/Screen Shot 2016-10-24 at 1.50.05 AM.png)
+
 Buttons:
 * Muni Location: Toggle to visualize current Muni locations (blue triangles)
 * Airbnb Location: Toggle to visualize Airbnb locations (orange circles)
