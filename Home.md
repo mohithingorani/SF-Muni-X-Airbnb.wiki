@@ -11,6 +11,8 @@ Work:
 * Neighbor and street details are revealed on mouseover.
 
 ![Image 1](https://github.com/mohithingorani/SF-Muni-X-Airbnb/blob/master/images/Screen%20Shot%202016-10-24%20at%201.49.52%20AM.png)
+
+![Image 2](https://github.com/mohithingorani/SF-Muni-X-Airbnb/blob/master/images/Screen%20Shot%202016-10-24%20at%201.50.05%20AM.png)
 Buttons:
 * Muni Location: Toggle to visualize current Muni locations (blue triangles)
 * Airbnb Location: Toggle to visualize Airbnb locations (orange circles)
@@ -18,3 +20,6 @@ Buttons:
 * Route Path: Toggle to visualize route path (color from muni path)
 * Selected Routes: Dropdown checkbox to select a subset of routes.
 
+![Image 3](https://github.com/mohithingorani/SF-Muni-X-Airbnb/blob/master/images/Screen%20Shot%202016-10-24%20at%201.52.15%20AM.png)
+
+![Image 4](https://github.com/mohithingorani/SF-Muni-X-Airbnb/blob/master/images/Screen%20Shot%202016-10-24%20at%201.52.26%20AM.png)
