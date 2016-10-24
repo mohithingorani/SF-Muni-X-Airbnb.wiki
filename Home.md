@@ -10,7 +10,7 @@ Work:
 * The Airbnb locations are represented as orange points. In future work the colors can represent price, distance from muni stop, convenience etc.
 * Neighbor and street details are revealed on mouseover.
 
-![1](SF-Muni-X-Airbnb/images/Screen Shot 2016-10-24 at 1.49.52 AM.png)
+![1]https://github.com/mohithingorani/SF-Muni-X-Airbnb/blob/master/images/Screen%20Shot%202016-10-24%20at%201.49.52%20AM.png)
 ![2](SF-Muni-X-Airbnb/images/Screen Shot 2016-10-24 at 1.50.05 AM.png)
 
 Buttons:
